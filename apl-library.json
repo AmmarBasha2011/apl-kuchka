@@ -1,20 +1,20 @@
 {
-  "name": "kuchka",
-  "package": "kuchka",
-  "version": "1.0.0",
-  "title": "مكتبة kuchka — مكتبة kuchka للغة APL للغة APL",
-  "description": "مكتبة kuchka للغة APL. كلمات عربية للغة APL تلف حزمة kuchka.",
-  "entry": "kuchka_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kuchka"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kuchka"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kuchka"
+ "name": "kuchka",
+ "package": "kuchka",
+ "version": "1.0.0",
+ "title": "مكتبة kuchka للغة APL",
+ "description": "مكتبة kuchka للغة APL. كلمات عربية للغة APL تلف حزمة kuchka.",
+ "entry": "kuchka_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kuchka"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kuchka"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kuchka"
 }
